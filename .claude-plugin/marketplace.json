@@ -1,0 +1,14 @@
+{
+  "name": "automations-reddit-ads-tools",
+  "description": "Audit Reddit Ads, review community and keyword targeting, draft transparent Reddit ad creative, and diagnose Reddit Pixel, Conversions API, attribution, CPA, and budget pacing with nine read-only skills.",
+  "owner": {
+    "name": "Automations.app"
+  },
+  "plugins": [
+    {
+      "name": "reddit-ads-optimizer-skills",
+      "source": ".",
+      "description": "Audit Reddit Ads, review community and keyword targeting, draft transparent Reddit ad creative, and diagnose Reddit Pixel, Conversions API, attribution, CPA, and budget pacing with nine read-only skills."
+    }
+  ]
+}

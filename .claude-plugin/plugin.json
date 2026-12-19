@@ -1,0 +1,27 @@
+{
+  "name": "reddit-ads-optimizer-skills",
+  "displayName": "Reddit Ads Optimizer – Automations.app",
+  "version": "1.0.0",
+  "description": "Audit Reddit Ads, review community and keyword targeting, draft transparent Reddit ad creative, and diagnose Reddit Pixel, Conversions API, attribution, CPA, and budget pacing with nine read-only skills.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Reddit Ads Optimizer",
+    "Reddit Ads",
+    "community targeting",
+    "Reddit ad creative",
+    "Reddit Pixel",
+    "Reddit Conversions API",
+    "PPC",
+    "attribution",
+    "CPA",
+    "reporting",
+    "budget pacing"
+  ]
+}
